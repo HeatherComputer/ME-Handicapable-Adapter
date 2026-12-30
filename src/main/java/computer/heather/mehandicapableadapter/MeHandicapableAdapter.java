@@ -5,7 +5,7 @@ import net.minecraftforge.fml.common.Mod.EventBusSubscriber;
 
 
 
-@Mod(modid = MeHandicapableAdapter.MODID, name = MeHandicapableAdapter.NAME, version = MeHandicapableAdapter.VERSION)
+@Mod(modid = MeHandicapableAdapter.MODID, name = MeHandicapableAdapter.NAME, version = MeHandicapableAdapter.VERSION, acceptableRemoteVersions = "*")
 @EventBusSubscriber
 public class MeHandicapableAdapter
 {
