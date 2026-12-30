@@ -4,7 +4,7 @@
   "name": "ME HandiCapable Adapter",
   "description": "Fixes insane lag caused by the ME Capability Adapter constantly trying to regenerate existing connections.",
   "version": "${version}",
-  "url": "https://github.com/HeatherComputer/MEHandiCapableAdapter",
+  "url": "https://github.com/HeatherComputer/ME-Handicapable-Adapter",
   "updateUrl": "",
   "authorList": ["Heather White"],
   "credits": "",
