@@ -2,16 +2,15 @@ package computer.heather.mehandicapableadapter.util;
 
 import appeng.api.networking.IGridConnection;
 import appeng.api.networking.IGridNode;
-import appeng.me.GridNode;
 
 public class ComparisonMaker {
     
-    public static boolean hasActualConnection(Object ignored, Object foundNodeObject, GridNode localNode) {
+    public static boolean hasActualConnection(Object ignored, Object foundNodeObject, IGridNode localNode) {
 
-        GridNode foundNode = (GridNode) foundNodeObject;
+        IGridNode foundNode = (IGridNode) foundNodeObject;
         
         boolean hasConnection = hasConnectionTo(localNode, foundNode) || hasConnectionTo(foundNode, localNode);
-        System.out.println("Has connection: " + hasConnection);
+        //System.out.println("Has connection: " + hasConnection);
         return hasConnection;
 
     }

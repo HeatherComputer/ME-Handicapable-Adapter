@@ -64,20 +64,6 @@ public class MeHandicapableAdapterTransformer implements IClassTransformer {
 
             }
 
-            //We're safe to insert the extra instructions right after the fist line number in the target method.
-            @Override
-            public void visitLineNumber(int line, Label start) {
-                super.visitLineNumber(line, start);
-                if (!written) {
-                    super.visitVarInsn(Opcodes.ILOAD, 3);
-
-                    super.visitMethodInsn(Opcodes.INVOKESTATIC, "co/uk/mommyheather/mehandicapableadapter/util/ReceiveGasBoolStore",
-                    "setBool", "(Z)V", false);
-
-                    written = true;
-                }
-            }
-
             @Override
             public void visitMethodInsn(int opcode, String owner, String name, String desc, boolean itf) {
                 //be VERY particular about where we inject
@@ -87,7 +73,7 @@ public class MeHandicapableAdapterTransformer implements IClassTransformer {
                     super.visitVarInsn(Opcodes.ALOAD, 0);
                     super.visitMethodInsn(Opcodes.INVOKESPECIAL, "me/yrf/mcmods/capadapter/parts/PartAECapAdapter", "getRemoteLinkNode", "()Lappeng/api/networking/IGridNode;", false);
                     //Now call our method.
-                    super.visitMethodInsn(Opcodes.INVOKESTATIC, "computer.heather/mehandicapableadapter/util/ComparisonMaker", "hasActualConnection", "(Ljava/lang/Object;Ljava/lang/Object;Lappeng/api/networking/IGridNode;)Z", itf);
+                    super.visitMethodInsn(Opcodes.INVOKESTATIC, "computer/heather/mehandicapableadapter/util/ComparisonMaker", "hasActualConnection", "(Ljava/lang/Object;Ljava/lang/Object;Lappeng/api/networking/IGridNode;)Z", itf);
                 }
                 else super.visitMethodInsn(opcode, owner, name, desc, itf);
             }
