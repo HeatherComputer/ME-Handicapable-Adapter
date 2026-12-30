@@ -1,0 +1,17 @@
+[
+{
+  "modid": "mehandicapableadapter",
+  "name": "ME HandiCapable Adapter",
+  "description": "Fixes insane lag caused by the ME Capability Adapter constantly trying to regenerate existing connections.",
+  "version": "${version}",
+  "url": "https://github.com/HeatherComputer/MEHandiCapableAdapter",
+  "updateUrl": "",
+  "authorList": ["Heather White"],
+  "credits": "",
+  "logoFile": "",
+  "screenshots": [],
+  "dependencies": [
+    "rf-capability-adapter"
+  ]
+}
+]
